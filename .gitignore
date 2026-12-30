@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+node_modules/
+*.log
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+*.sql
+*.csv
+*.dump
